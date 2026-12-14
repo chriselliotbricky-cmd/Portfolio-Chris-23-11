@@ -180,6 +180,7 @@ footer{text-align:center;color:var(--muted);padding:48px 20px 56px;font-size:.9r
       <a href="#stage-hopital">St Joseph</a>
       <a href="#stage">Cité Royale</a>
        <a href="#projet-java">Projet Java M2L</a>
+      <a href="#veille">Veille technologique</a>
       <a href="#synthese">Synthèse</a>
       <a href="#contact">Contact</a>
     </nav>
@@ -875,6 +876,99 @@ COMMIT;
 
     </div>
 
+  </div>
+
+
+  <!-- VEILLE TECHNOLOGIQUE -->
+  <div class="section-wrap" id="veille">
+    <p class="section-label">BTS SIO — Cybersécurité et intelligence artificielle</p>
+    <h2 class="section-title">Veille technologique : sécuriser les chatbots IA dans les applications web</h2>
+    <p class="pj-sub">Problématique : comment les évolutions de l'intelligence artificielle obligent-elles les développeurs à adapter la sécurité des chatbots ?</p>
+
+    <div class="card">
+      <h3>Objectif de cette veille</h3>
+      <p>Cette veille porte sur les évolutions de l'intelligence artificielle générative et sur leurs conséquences pour la sécurité des applications web. Elle ne se limite pas à présenter les risques connus : elle suit les publications récentes, repère les nouvelles menaces et identifie les mesures que les développeurs doivent intégrer à leurs pratiques.</p>
+      <div class="tag-row">
+        <span class="tag">Cybersécurité</span>
+        <span class="tag">Chatbots IA</span>
+        <span class="tag">Applications web</span>
+        <span class="tag">OWASP</span>
+        <span class="tag">ANSSI</span>
+      </div>
+    </div>
+
+    <h3 style="margin:30px 0 14px">1. Les évolutions technologiques</h3>
+    <div class="pj-grid">
+      <article class="card">
+        <h3>Des chatbots aux agents IA</h3>
+        <p>Les chatbots ne servent plus uniquement à répondre à des questions. Certains systèmes peuvent consulter des documents, interroger des bases de données ou utiliser des outils externes. Ces capacités augmentent les possibilités offertes aux utilisateurs, mais aussi les conséquences possibles d'une mauvaise configuration.</p>
+      </article>
+      <article class="card">
+        <h3>Un périmètre de sécurité plus large</h3>
+        <p>Lorsqu'une IA peut utiliser des outils, accéder à des données ou déclencher des actions, il faut contrôler précisément ses permissions. Le modèle d'IA ne doit jamais décider seul des droits d'un utilisateur : ces vérifications doivent être réalisées par le backend.</p>
+      </article>
+    </div>
+
+    <h3 style="margin:30px 0 14px">2. Actualités et publications suivies</h3>
+    <div class="pj-timeline pj-card">
+      <article class="card">
+        <p class="mission-num">4 février 2026 — ANSSI / CERT-FR</p>
+        <h3>L'IA générative face aux attaques informatiques</h3>
+        <p>Dans sa synthèse de la menace, l'ANSSI explique que l'IA générative peut aider les attaquants à différentes étapes, par exemple pour préparer des opérations d'ingénierie sociale ou développer des programmes malveillants. Le document rappelle aussi que les systèmes d'IA peuvent eux-mêmes être ciblés, notamment par l'empoisonnement de modèles, la compromission de la chaîne logicielle ou l'exfiltration de données.</p>
+        <p><strong>Ce que j'en retiens :</strong> il faut protéger à la fois l'application qui utilise l'IA, les données qu'elle traite et les composants logiciels dont elle dépend.</p>
+        <p class="linkbar"><a href="https://cyber.gouv.fr/actualites/synthese-de-la-menace-sur-lia-generative-face-aux-attaques-informatiques/" target="_blank" rel="noopener noreferrer">Lire la synthèse de l'ANSSI ↗</a> · <a href="https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-001/" target="_blank" rel="noopener noreferrer">Consulter le rapport CERT-FR ↗</a></p>
+      </article>
+      <article class="card">
+        <p class="mission-num">4 août 2026 — OWASP GenAI Security Project</p>
+        <h3>Publication de l'OWASP GenAI LLM Top 10 2026</h3>
+        <p>Cette nouvelle édition actualise les principaux risques de sécurité des applications utilisant des grands modèles de langage (LLM). Elle met notamment en avant l'injection de prompt, la divulgation d'informations sensibles et l'excès d'autonomie accordée à l'IA. Elle aborde également les risques liés à la chaîne logicielle, à l'empoisonnement des données et à la consommation excessive de ressources.</p>
+        <p><strong>Ce que j'en retiens :</strong> la sécurité doit être pensée dès la conception : limiter les permissions, contrôler les données accessibles et encadrer les actions réalisées par les outils connectés au chatbot.</p>
+        <p class="linkbar"><a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/" target="_blank" rel="noopener noreferrer">Consulter l'OWASP GenAI LLM Top 10 2026 ↗</a> · <a href="https://github.com/GenAI-Security-Project/GenAI-LLM-Top10" target="_blank" rel="noopener noreferrer">Voir le dépôt officiel ↗</a></p>
+      </article>
+    </div>
+
+    <h3 style="margin:30px 0 14px">3. Principaux risques et mesures de protection</h3>
+    <div class="pj-scroll">
+      <table class="pj-table">
+        <thead><tr><th>Risque</th><th>Explication</th><th>Mesure de protection</th></tr></thead>
+        <tbody>
+          <tr><td><strong>Injection de prompt</strong></td><td>Un utilisateur ou un contenu externe tente de détourner les instructions du modèle.</td><td>Filtrer et encadrer les entrées, séparer les instructions des données et tester les scénarios d'attaque.</td></tr>
+          <tr><td><strong>Divulgation de données</strong></td><td>Le chatbot peut révéler des informations confidentielles auxquelles il ne devrait pas donner accès.</td><td>Appliquer les droits côté serveur, limiter les données transmises au modèle et éviter d'envoyer des secrets dans les prompts.</td></tr>
+          <tr><td><strong>Excès d'autonomie</strong></td><td>L'IA dispose de permissions trop importantes ou peut déclencher des actions sensibles.</td><td>Appliquer le principe du moindre privilège et demander une validation humaine avant les actions importantes.</td></tr>
+          <tr><td><strong>Clé API exposée</strong></td><td>Une clé placée dans le JavaScript public peut être récupérée par les visiteurs.</td><td>Conserver les secrets côté serveur, dans des variables d'environnement ou un gestionnaire de secrets.</td></tr>
+          <tr><td><strong>Consommation excessive</strong></td><td>Des requêtes trop nombreuses ou trop coûteuses peuvent entraîner des dépenses ou une indisponibilité.</td><td>Mettre en place des quotas, des limites de taille et une surveillance de la consommation.</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h3 style="margin:30px 0 14px">4. Conséquences pour le métier de développeur</h3>
+    <div class="card">
+      <p>Ces évolutions montrent qu'un développeur ne doit pas seulement intégrer une API d'intelligence artificielle. Il doit aussi sécuriser les échanges, protéger les données, contrôler les permissions et surveiller les dépendances utilisées par son application.</p>
+      <ul>
+        <li>Vérifier les autorisations dans le backend et non dans les seules instructions du chatbot.</li>
+        <li>Ne jamais exposer les clés API dans le code JavaScript envoyé au navigateur.</li>
+        <li>Limiter les accès de l'IA aux données et aux outils strictement nécessaires.</li>
+        <li>Journaliser les événements utiles et surveiller les volumes de requêtes.</li>
+        <li>Prévoir une validation humaine pour les opérations sensibles.</li>
+      </ul>
+    </div>
+
+    <h3 style="margin:30px 0 14px">5. Méthode de suivi de la veille</h3>
+    <div class="card">
+      <p>Pour maintenir cette veille à jour, les sources suivantes peuvent être consultées régulièrement :</p>
+      <ul>
+        <li><strong>OWASP GenAI Security Project :</strong> mises à jour des risques et recommandations pour sécuriser les applications d'IA.</li>
+        <li><strong>ANSSI :</strong> guides et recommandations de sécurité pour les systèmes d'information et l'IA générative.</li>
+        <li><strong>CERT-FR :</strong> alertes, avis et rapports sur les menaces et vulnérabilités.</li>
+        <li><strong>GitHub Security Advisories :</strong> vulnérabilités affectant les bibliothèques et dépendances logicielles.</li>
+      </ul>
+      <p>La démarche consiste à relever la date de chaque publication, identifier ce qui est nouveau, évaluer les conséquences pour une application web et noter les mesures de protection à appliquer. Les actualités présentées ci-dessus constituent les premiers points de suivi de cette veille.</p>
+    </div>
+
+    <h3 style="margin:30px 0 14px">Bilan de la veille</h3>
+    <div class="card">
+      <p>Cette veille met en évidence une évolution importante : les applications intégrant l'IA deviennent plus capables d'agir et d'accéder à des ressources externes. Leur sécurité doit donc évoluer en même temps que leurs fonctionnalités. Pour un développeur en BTS SIO option SLAM, cela implique de connaître les nouvelles menaces, de protéger les données des utilisateurs et de concevoir des applications avec des permissions limitées et des contrôles côté serveur.</p>
+    </div>
   </div>
 
   <!-- SYNTHESE -->
