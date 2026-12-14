@@ -881,93 +881,113 @@ COMMIT;
 
   <!-- VEILLE TECHNOLOGIQUE -->
   <div class="section-wrap" id="veille">
-    <p class="section-label">BTS SIO — Cybersécurité et intelligence artificielle</p>
-    <h2 class="section-title">Veille technologique : sécuriser les chatbots IA dans les applications web</h2>
-    <p class="pj-sub">Problématique : comment les évolutions de l'intelligence artificielle obligent-elles les développeurs à adapter la sécurité des chatbots ?</p>
+    <p class="section-label">BTS SIO — Option SLAM</p>
+    <h2 class="section-title">Veille technologique : l'intelligence artificielle dans les applications web et les enjeux de sécurité</h2>
+    <p class="pj-sub">Problématique : comment intégrer les nouvelles technologies d'intelligence artificielle dans les applications web tout en garantissant leur performance et leur sécurité ?</p>
 
     <div class="card">
-      <h3>Objectif de cette veille</h3>
-      <p>Cette veille porte sur les évolutions de l'intelligence artificielle générative et sur leurs conséquences pour la sécurité des applications web. Elle ne se limite pas à présenter les risques connus : elle suit les publications récentes, repère les nouvelles menaces et identifie les mesures que les développeurs doivent intégrer à leurs pratiques.</p>
+      <h3>1. Présentation et objectifs de la veille</h3>
+      <p>Cette veille technologique porte sur l'intégration de l'intelligence artificielle dans les applications web et sur les enjeux de sécurité associés. J'ai choisi ce sujet car l'intelligence artificielle évolue rapidement et prend une place de plus en plus importante dans le développement web.</p>
+      <p>Elle permet notamment d'intégrer des assistants intelligents, d'automatiser certaines tâches et d'améliorer les fonctionnalités des applications. L'objectif de cette veille est de suivre ces évolutions, de comprendre leur fonctionnement et d'identifier les bonnes pratiques pour développer des applications modernes, performantes et sécurisées.</p>
       <div class="tag-row">
-        <span class="tag">Cybersécurité</span>
-        <span class="tag">Chatbots IA</span>
+        <span class="tag">Intelligence artificielle</span>
+        <span class="tag">LLM</span>
         <span class="tag">Applications web</span>
+        <span class="tag">WebGPU</span>
+        <span class="tag">Cybersécurité</span>
         <span class="tag">OWASP</span>
-        <span class="tag">ANSSI</span>
+        <span class="tag">CNIL</span>
       </div>
     </div>
 
-    <h3 style="margin:30px 0 14px">1. Les évolutions technologiques</h3>
+    <h3 style="margin:30px 0 14px">2. Méthode de recherche : Google Alerts</h3>
+    <div class="card">
+      <p>Pour réaliser cette veille, j'utilise <strong>Google Alerts</strong>. J'ai configuré plusieurs alertes à partir de mots-clés précis afin de recevoir automatiquement par e-mail des articles et des publications correspondant à mes recherches.</p>
+      <p>Les mots-clés surveillés sont notamment :</p>
+      <ul>
+        <li>« IA dans les applications web » ;</li>
+        <li>« Frameworks IA pour le web » ;</li>
+        <li>« LLM pour applications web » ;</li>
+        <li>« Sécurité IA applications web » ;</li>
+        <li>« WebGPU et intelligence artificielle ».</li>
+      </ul>
+      <p>Cette méthode me permet de suivre régulièrement les nouveautés sans devoir rechercher manuellement chaque information. Les résultats reçus doivent ensuite être triés et analysés pour retenir les informations utiles au développement web.</p>
+      <p class="linkbar"><a href="https://www.google.com/alerts" target="_blank" rel="noopener noreferrer">Accéder à Google Alerts ↗</a></p>
+      <figure class="pj-figure" style="display:block;text-align:center;padding:14px">
+        <img src="assets/google-alerts-capture.webp" alt="Capture d'écran de la boîte Gmail montrant les alertes Google reçues sur l'intelligence artificielle dans les applications web" loading="lazy" style="display:block;width:100%;max-width:1100px;margin:0 auto">
+        <figcaption class="tiny" style="margin-top:10px">Capture d'écran de ma boîte de réception : on voit les alertes Google reçues sur l'IA dans les applications web, les frameworks IA, les LLM, WebGPU et la sécurité. Ces notifications me permettent de repérer régulièrement de nouvelles informations et de suivre les évolutions technologiques.</figcaption>
+      </figure>
+    </div>
+
+    <h3 style="margin:30px 0 14px">3. Les évolutions technologiques étudiées</h3>
     <div class="pj-grid">
       <article class="card">
-        <h3>Des chatbots aux agents IA</h3>
-        <p>Les chatbots ne servent plus uniquement à répondre à des questions. Certains systèmes peuvent consulter des documents, interroger des bases de données ou utiliser des outils externes. Ces capacités augmentent les possibilités offertes aux utilisateurs, mais aussi les conséquences possibles d'une mauvaise configuration.</p>
+        <h3>A. L'intégration des LLM dans les applications web</h3>
+        <p>Les LLM (grands modèles de langage) permettent d'ajouter des assistants intelligents capables de répondre aux questions des utilisateurs et de faciliter certaines tâches.</p>
+        <p>Techniquement, un développeur peut utiliser une <strong>API</strong> pour connecter son application web à un modèle d'intelligence artificielle. L'application transmet une demande au service d'IA, puis récupère et affiche la réponse à l'utilisateur.</p>
+        <div class="tag-row"><span class="tag">LLM</span><span class="tag">API</span><span class="tag">Chatbot</span></div>
       </article>
       <article class="card">
-        <h3>Un périmètre de sécurité plus large</h3>
-        <p>Lorsqu'une IA peut utiliser des outils, accéder à des données ou déclencher des actions, il faut contrôler précisément ses permissions. Le modèle d'IA ne doit jamais décider seul des droits d'un utilisateur : ces vérifications doivent être réalisées par le backend.</p>
+        <h3>B. L'intelligence artificielle directement dans le navigateur</h3>
+        <p>Je surveille notamment <strong>WebGPU</strong>, une technologie qui permet aux applications web d'utiliser les capacités de calcul graphique de certains appareils.</p>
+        <p>Elle peut permettre d'effectuer certains traitements directement sur l'appareil de l'utilisateur, de réduire certains échanges avec des serveurs externes et d'améliorer les performances. Son utilisation dépend toutefois de la compatibilité du navigateur et du matériel.</p>
+        <div class="tag-row"><span class="tag">WebGPU</span><span class="tag">Navigateur</span><span class="tag">Calcul local</span></div>
+      </article>
+      <article class="card">
+        <h3>C. L'optimisation des modèles d'intelligence artificielle</h3>
+        <p>Une autre évolution consiste à réduire la <strong>latence</strong>, c'est-à-dire le temps nécessaire pour obtenir une réponse de l'IA.</p>
+        <p>Plusieurs techniques peuvent être utilisées : la mise en cache pour éviter de recalculer certaines réponses, le streaming pour afficher progressivement le résultat et l'utilisation de modèles plus légers pour accélérer le traitement.</p>
+        <div class="tag-row"><span class="tag">Latence</span><span class="tag">Cache</span><span class="tag">Streaming</span></div>
       </article>
     </div>
 
-    <h3 style="margin:30px 0 14px">2. Actualités et publications suivies</h3>
-    <div class="pj-timeline pj-card">
-      <article class="card">
-        <p class="mission-num">4 février 2026 — ANSSI / CERT-FR</p>
-        <h3>L'IA générative face aux attaques informatiques</h3>
-        <p>Dans sa synthèse de la menace, l'ANSSI explique que l'IA générative peut aider les attaquants à différentes étapes, par exemple pour préparer des opérations d'ingénierie sociale ou développer des programmes malveillants. Le document rappelle aussi que les systèmes d'IA peuvent eux-mêmes être ciblés, notamment par l'empoisonnement de modèles, la compromission de la chaîne logicielle ou l'exfiltration de données.</p>
-        <p><strong>Ce que j'en retiens :</strong> il faut protéger à la fois l'application qui utilise l'IA, les données qu'elle traite et les composants logiciels dont elle dépend.</p>
-        <p class="linkbar"><a href="https://cyber.gouv.fr/actualites/synthese-de-la-menace-sur-lia-generative-face-aux-attaques-informatiques/" target="_blank" rel="noopener noreferrer">Lire la synthèse de l'ANSSI ↗</a> · <a href="https://cert.cyber.gouv.fr/cti/CERTFR-2026-CTI-001/" target="_blank" rel="noopener noreferrer">Consulter le rapport CERT-FR ↗</a></p>
-      </article>
-      <article class="card">
-        <p class="mission-num">4 août 2026 — OWASP GenAI Security Project</p>
-        <h3>Publication de l'OWASP GenAI LLM Top 10 2026</h3>
-        <p>Cette nouvelle édition actualise les principaux risques de sécurité des applications utilisant des grands modèles de langage (LLM). Elle met notamment en avant l'injection de prompt, la divulgation d'informations sensibles et l'excès d'autonomie accordée à l'IA. Elle aborde également les risques liés à la chaîne logicielle, à l'empoisonnement des données et à la consommation excessive de ressources.</p>
-        <p><strong>Ce que j'en retiens :</strong> la sécurité doit être pensée dès la conception : limiter les permissions, contrôler les données accessibles et encadrer les actions réalisées par les outils connectés au chatbot.</p>
-        <p class="linkbar"><a href="https://genai.owasp.org/resource/owasp-genai-llm-top-10-2026/" target="_blank" rel="noopener noreferrer">Consulter l'OWASP GenAI LLM Top 10 2026 ↗</a> · <a href="https://github.com/GenAI-Security-Project/GenAI-LLM-Top10" target="_blank" rel="noopener noreferrer">Voir le dépôt officiel ↗</a></p>
-      </article>
-    </div>
-
-    <h3 style="margin:30px 0 14px">3. Principaux risques et mesures de protection</h3>
-    <div class="pj-scroll">
-      <table class="pj-table">
-        <thead><tr><th>Risque</th><th>Explication</th><th>Mesure de protection</th></tr></thead>
-        <tbody>
-          <tr><td><strong>Injection de prompt</strong></td><td>Un utilisateur ou un contenu externe tente de détourner les instructions du modèle.</td><td>Filtrer et encadrer les entrées, séparer les instructions des données et tester les scénarios d'attaque.</td></tr>
-          <tr><td><strong>Divulgation de données</strong></td><td>Le chatbot peut révéler des informations confidentielles auxquelles il ne devrait pas donner accès.</td><td>Appliquer les droits côté serveur, limiter les données transmises au modèle et éviter d'envoyer des secrets dans les prompts.</td></tr>
-          <tr><td><strong>Excès d'autonomie</strong></td><td>L'IA dispose de permissions trop importantes ou peut déclencher des actions sensibles.</td><td>Appliquer le principe du moindre privilège et demander une validation humaine avant les actions importantes.</td></tr>
-          <tr><td><strong>Clé API exposée</strong></td><td>Une clé placée dans le JavaScript public peut être récupérée par les visiteurs.</td><td>Conserver les secrets côté serveur, dans des variables d'environnement ou un gestionnaire de secrets.</td></tr>
-          <tr><td><strong>Consommation excessive</strong></td><td>Des requêtes trop nombreuses ou trop coûteuses peuvent entraîner des dépenses ou une indisponibilité.</td><td>Mettre en place des quotas, des limites de taille et une surveillance de la consommation.</td></tr>
-        </tbody>
-      </table>
-    </div>
-
-    <h3 style="margin:30px 0 14px">4. Conséquences pour le métier de développeur</h3>
+    <h3 style="margin:30px 0 14px">4. Les enjeux de cybersécurité</h3>
     <div class="card">
-      <p>Ces évolutions montrent qu'un développeur ne doit pas seulement intégrer une API d'intelligence artificielle. Il doit aussi sécuriser les échanges, protéger les données, contrôler les permissions et surveiller les dépendances utilisées par son application.</p>
+      <p>L'intégration de l'intelligence artificielle dans les applications web entraîne de nouveaux risques. Il est donc nécessaire de prendre en compte la sécurité dès la conception de l'application.</p>
+      <div class="pj-scroll">
+        <table class="pj-table">
+          <thead><tr><th>Risque</th><th>Explication</th><th>Mesure de protection</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Injection de prompt</strong></td><td>Une personne envoie des instructions malveillantes pour essayer de détourner le comportement de l'IA.</td><td>Encadrer les instructions, contrôler les entrées et tester les scénarios d'attaque.</td></tr>
+            <tr><td><strong>Fuite de données personnelles</strong></td><td>Des informations confidentielles peuvent être transmises ou révélées par le système d'IA.</td><td>Limiter les données envoyées au service d'IA et ne pas transmettre d'informations sensibles inutilement.</td></tr>
+            <tr><td><strong>API mal sécurisée</strong></td><td>Une API ou une clé d'accès insuffisamment protégée peut être utilisée par une personne non autorisée.</td><td>Conserver les clés API côté serveur, vérifier les autorisations et appliquer des contrôles d'accès.</td></tr>
+            <tr><td><strong>Données reçues non contrôlées</strong></td><td>Des données incorrectes ou malveillantes peuvent être envoyées à l'application ou au modèle.</td><td>Valider les données reçues et contrôler les réponses avant leur utilisation.</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <h3 style="margin:30px 0 14px">5. Organismes et ressources de référence</h3>
+    <div class="pj-grid">
+      <article class="card">
+        <h3>OWASP</h3>
+        <p>L'OWASP propose des ressources et des recommandations pour améliorer la sécurité des applications web, notamment celles qui utilisent des modèles d'intelligence artificielle.</p>
+        <p class="linkbar"><a href="https://owasp.org/www-project-top-ten/" target="_blank" rel="noopener noreferrer">Consulter OWASP Top 10 ↗</a> · <a href="https://genai.owasp.org/" target="_blank" rel="noopener noreferrer">OWASP GenAI Security Project ↗</a></p>
+      </article>
+      <article class="card">
+        <h3>CNIL</h3>
+        <p>La CNIL informe et accompagne les organisations sur la protection des données personnelles. Ses ressources permettent de mieux comprendre les précautions à prendre lors de l'utilisation de l'intelligence artificielle.</p>
+        <p class="linkbar"><a href="https://www.cnil.fr/fr/intelligence-artificielle" target="_blank" rel="noopener noreferrer">Consulter les ressources de la CNIL sur l'IA ↗</a></p>
+      </article>
+    </div>
+
+    <h3 style="margin:30px 0 14px">6. Application au métier de développeur</h3>
+    <div class="card">
+      <p>En tant que futur développeur, ces évolutions montrent qu'il ne suffit pas de savoir connecter une application à une API d'intelligence artificielle. Il faut également veiller à la performance du service et à la protection des utilisateurs.</p>
       <ul>
-        <li>Vérifier les autorisations dans le backend et non dans les seules instructions du chatbot.</li>
-        <li>Ne jamais exposer les clés API dans le code JavaScript envoyé au navigateur.</li>
-        <li>Limiter les accès de l'IA aux données et aux outils strictement nécessaires.</li>
-        <li>Journaliser les événements utiles et surveiller les volumes de requêtes.</li>
-        <li>Prévoir une validation humaine pour les opérations sensibles.</li>
+        <li>Protéger les clés API et ne pas les placer dans le code JavaScript visible par les visiteurs.</li>
+        <li>Vérifier les autorisations des utilisateurs côté serveur.</li>
+        <li>Valider les données reçues et contrôler les échanges avec les services d'IA.</li>
+        <li>Limiter les informations personnelles transmises aux modèles.</li>
+        <li>Surveiller les performances et le temps de réponse de l'application.</li>
       </ul>
     </div>
 
-    <h3 style="margin:30px 0 14px">5. Méthode de suivi de la veille</h3>
+    <h3 style="margin:30px 0 14px">7. Bilan de la veille</h3>
     <div class="card">
-      <p>Pour maintenir cette veille à jour, les sources suivantes peuvent être consultées régulièrement :</p>
-      <ul>
-        <li><strong>OWASP GenAI Security Project :</strong> mises à jour des risques et recommandations pour sécuriser les applications d'IA.</li>
-        <li><strong>ANSSI :</strong> guides et recommandations de sécurité pour les systèmes d'information et l'IA générative.</li>
-        <li><strong>CERT-FR :</strong> alertes, avis et rapports sur les menaces et vulnérabilités.</li>
-        <li><strong>GitHub Security Advisories :</strong> vulnérabilités affectant les bibliothèques et dépendances logicielles.</li>
-      </ul>
-      <p>La démarche consiste à relever la date de chaque publication, identifier ce qui est nouveau, évaluer les conséquences pour une application web et noter les mesures de protection à appliquer. Les actualités présentées ci-dessus constituent les premiers points de suivi de cette veille.</p>
-    </div>
-
-    <h3 style="margin:30px 0 14px">Bilan de la veille</h3>
-    <div class="card">
-      <p>Cette veille met en évidence une évolution importante : les applications intégrant l'IA deviennent plus capables d'agir et d'accéder à des ressources externes. Leur sécurité doit donc évoluer en même temps que leurs fonctionnalités. Pour un développeur en BTS SIO option SLAM, cela implique de connaître les nouvelles menaces, de protéger les données des utilisateurs et de concevoir des applications avec des permissions limitées et des contrôles côté serveur.</p>
+      <p>Cette veille m'a permis de comprendre que le développement web évolue avec l'intelligence artificielle. Les LLM facilitent l'ajout d'assistants intelligents, WebGPU ouvre des possibilités de traitement directement dans le navigateur et différentes techniques permettent d'améliorer les performances des modèles.</p>
+      <p>J'ai également compris que ces nouvelles fonctionnalités apportent des risques, notamment les injections de prompt, les fuites de données personnelles et les problèmes de sécurisation des API. En tant que futur développeur, il est donc important de suivre les évolutions techniques, de connaître leurs limites et d'appliquer les bonnes pratiques de cybersécurité.</p>
+      <p><strong>Cette veille me permet de suivre les évolutions de mon domaine professionnel et de mieux comprendre comment concevoir des applications web modernes, performantes et sécurisées.</strong></p>
     </div>
   </div>
 
